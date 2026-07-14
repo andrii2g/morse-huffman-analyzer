@@ -26,7 +26,7 @@ internal static class InputResolver
         else if (inputFile is not null)
         {
             content = await ReadFileAsync(inputFile, cancellationToken);
-            source = inputFile.FullName;
+            source = inputFile.ToString();
         }
         else if (console.IsInputRedirected)
         {

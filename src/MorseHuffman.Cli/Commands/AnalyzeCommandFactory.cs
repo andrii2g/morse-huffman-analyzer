@@ -92,7 +92,7 @@ internal static class AnalyzeCommandFactory
 
             request = AnalysisRequest.ForProfile(
                 FrequencyProfileLoader.Load(json),
-                options.ProfileFile.FullName);
+                options.ProfileFile.ToString());
         }
         else
         {
