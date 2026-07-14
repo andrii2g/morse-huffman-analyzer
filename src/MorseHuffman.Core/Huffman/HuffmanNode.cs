@@ -43,7 +43,7 @@ internal sealed class HuffmanNode
         return new HuffmanNode(
             null,
             checked(left.Weight + right.Weight),
-            char.Min(left.MinimumSymbol, right.MinimumSymbol),
+            left.MinimumSymbol < right.MinimumSymbol ? left.MinimumSymbol : right.MinimumSymbol,
             sequence,
             left,
             right);
