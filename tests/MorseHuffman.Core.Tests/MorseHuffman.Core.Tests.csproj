@@ -16,4 +16,8 @@
     </PackageReference>
     <ProjectReference Include="../../src/MorseHuffman.Core/MorseHuffman.Core.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="../../samples/sample.txt" Link="samples/sample.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/expected-report.md" Link="samples/expected-report.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>
