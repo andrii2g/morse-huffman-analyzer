@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MorseHuffman.Core/MorseHuffman.Core.csproj" />
+    <Project Path="src/MorseHuffman.Cli/MorseHuffman.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MorseHuffman.Core.Tests/MorseHuffman.Core.Tests.csproj" />
+    <Project Path="tests/MorseHuffman.Cli.Tests/MorseHuffman.Cli.Tests.csproj" />
+  </Folder>
+</Solution>
