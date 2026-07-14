@@ -1,0 +1,3 @@
+Morse code gives short patterns to common letters.
+Huffman coding builds an optimal binary prefix code for a measured distribution.
+This project compares both models without pretending that dots, dashes, timing units, and bits are identical.
